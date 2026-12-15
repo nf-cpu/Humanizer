@@ -58,7 +58,8 @@ namespace Humanizer
         /// <param name="input">The string to be titleized</param>
         public static string Titleize(this string input)
         {
-            return input.Humanize(LetterCasing.Title);
+            var result = input.Humanize(LetterCasing.Title);
+            return result.Length == 0 ? input : result;
         }
 
         /// <summary>
