@@ -31,10 +31,9 @@ namespace Humanizer
                     (match.Value.Length > 1 || (match.Index > 0 && input[match.Index - 1] == ' ') || match.Value == "I")
                     ? match.Value
                     : match.Value.ToLower()));
-            if (result == "")
-                return input;
+          
             return result.Length > 0 ? char.ToUpper(result[0]) +
-                result.Substring(1, result.Length - 1) : result;
+                result.Substring(1, result.Length - 1) :input;
         }
 
         /// <summary>

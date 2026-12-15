@@ -22,5 +22,15 @@ namespace Humanizer.Tests
             var result = "@@".Titleize();
             Assert.Equal("@@", result);
         }
+        [Fact]
+      
+     
+        public void Pascalize_RemovesDashes()
+        {
+            var result = "some-title".Pascalize();
+           
+
+            Assert.Equal("SomeTitle", result);
+        }
     }
 }
