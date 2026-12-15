@@ -23,5 +23,15 @@ namespace Humanizer.Tests
 
             Assert.Equal(expected, actual);
         }
+        [Fact]
+        public void Pascalize_RemovesDashes()
+        {
+            var input = "some-title";
+            var expected = "SomeTitle";
+
+            var actual = input.Pascalize();
+
+            Assert.Equal(expected, actual);
+        }
     }
 }
