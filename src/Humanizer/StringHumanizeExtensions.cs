@@ -25,6 +25,7 @@ namespace Humanizer
 
         private static string FromPascalCase(string input)
         {
+
             var result = string.Join(" ", PascalCaseWordPartsRegex
                 .Matches(input).Cast<Match>()
                 .Select(match => match.Value.ToCharArray().All(char.IsUpper) &&
@@ -32,8 +33,7 @@ namespace Humanizer
                     ? match.Value
                     : match.Value.ToLower()));
 
-            return result.Length > 0 ? char.ToUpper(result[0]) +
-                result.Substring(1, result.Length - 1) : result;
+            return result.Length > 0 ? char.ToUpper(result[0]) + result.Substring(1, result.Length - 1) : input;
         }
 
         /// <summary>
