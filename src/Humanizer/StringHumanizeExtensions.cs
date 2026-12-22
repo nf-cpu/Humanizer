@@ -33,7 +33,7 @@ namespace Humanizer
                     : match.Value.ToLower()));
 
             return result.Length > 0 ? char.ToUpper(result[0]) +
-                result.Substring(1, result.Length - 1) : result;
+                result.Substring(1, result.Length - 1) : input;
         }
 
         /// <summary>
